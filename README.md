@@ -31,7 +31,7 @@ The app centers on a **Your draft** editor (up to 600 characters), **How it work
 | Framework | [Next.js 16](https://nextjs.org) (App Router) |
 | UI | React 19, [Tailwind CSS](https://tailwindcss.com), [DaisyUI](https://daisyui.com) |
 | AI | [AI SDK](https://sdk.vercel.ai) (`@ai-sdk/openai`, `@ai-sdk/anthropic`) |
-| DB | `mongodb` / `mongoose`, `@next-auth/mongodb-adapter` |
+| DB | `mongodb` / `mongoose`, `@auth/mongodb-adapter` |
 | Auth | [NextAuth.js](https://next-auth.js.org) |
 
 ---
